@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HNSW", "HNSW\HNSW.csproj", "{1CBEA98C-3C90-4FB0-B0E6-F728D40382E5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HNSW.Core", "HNSW.Core\HNSW.Core.csproj", "{F2299011-B892-41D6-B125-1C72E0B47B76}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1CBEA98C-3C90-4FB0-B0E6-F728D40382E5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1CBEA98C-3C90-4FB0-B0E6-F728D40382E5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1CBEA98C-3C90-4FB0-B0E6-F728D40382E5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1CBEA98C-3C90-4FB0-B0E6-F728D40382E5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F2299011-B892-41D6-B125-1C72E0B47B76}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F2299011-B892-41D6-B125-1C72E0B47B76}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F2299011-B892-41D6-B125-1C72E0B47B76}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F2299011-B892-41D6-B125-1C72E0B47B76}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
