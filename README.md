@@ -1,0 +1,1 @@
+[HNSW](https://en.wikipedia.org/wiki/Hierarchical_navigable_small_world) algorithm impementation (that widely used in many vector databases to increase speed of vector search) done for educational purposes.
