@@ -4,3 +4,5 @@
 /HNSW.Core/obj
 /HNSW.Core/bin
 /HNSW.sln.DotSettings.user
+/HNSW.Tests/obj
+/HNSW.Tests/bin

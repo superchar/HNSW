@@ -4,6 +4,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HNSW", "HNSW\HNSW.csproj", 
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HNSW.Core", "HNSW.Core\HNSW.Core.csproj", "{F2299011-B892-41D6-B125-1C72E0B47B76}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HNSW.Tests", "HNSW.Tests\HNSW.Tests.csproj", "{BF5D14CF-11E8-49CA-BBEA-A3DFB5B761CC}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -18,5 +20,9 @@ Global
 		{F2299011-B892-41D6-B125-1C72E0B47B76}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F2299011-B892-41D6-B125-1C72E0B47B76}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F2299011-B892-41D6-B125-1C72E0B47B76}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BF5D14CF-11E8-49CA-BBEA-A3DFB5B761CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF5D14CF-11E8-49CA-BBEA-A3DFB5B761CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF5D14CF-11E8-49CA-BBEA-A3DFB5B761CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF5D14CF-11E8-49CA-BBEA-A3DFB5B761CC}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
